@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+credit.csv
+scored_transactions.csv
+digital_scored.csv
