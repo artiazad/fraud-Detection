@@ -1,5 +1,7 @@
 # Credit & Digital Transaction Fraud Detection
 
+https://fraud-detection-wqhx6u8k4ekw42mbapl82w.streamlit.app/
+
 An anomaly detection project using Python, PyOD (`IForest`, `ECOD`), Scikit-learn, and Streamlit to score credit card transactions and simulate digital (UPI-style) payments.
 
 ## Folder Structure
